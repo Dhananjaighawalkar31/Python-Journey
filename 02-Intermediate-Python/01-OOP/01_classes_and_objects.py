@@ -224,3 +224,25 @@ book3.display_book()
 
 print("\nBook 4:")
 book4.display_book()
+
+
+class Mobile:
+    def __init__(self,brand,model,price):
+        self.brand = brand
+        self.model = model
+        self.price = price
+
+    def __str__(self):
+        return f"Brand : {self.brand} Model : {self.model} Price : {self.price}"
+
+class Product:
+    def __new__(cls):
+        print("Object is Created")
+        return super().__new__(cls)  
+    def __init__(self,product_name,price):
+        print("Object is initialized")
+        self.product_name = product_name
+        self.price = price
+p1 = Product("Laptop", 65000)
+p2 = Product("Mobile", 30000)
+p3 = Product("Headphones", 2500)        
