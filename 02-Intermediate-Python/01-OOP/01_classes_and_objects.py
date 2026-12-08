@@ -246,3 +246,81 @@ class Product:
 p1 = Product("Laptop", 65000)
 p2 = Product("Mobile", 30000)
 p3 = Product("Headphones", 2500)        
+
+class ShoppingCart:
+    def __init__(self):
+        self.list = []
+        self.bill_amount = 0
+
+    def add_product(self,product_name,price):
+        self.list.append({"product_name": product_name, "price": price})
+        self.bill_amount += price
+
+    def remove_product(self,product_name):
+        
+        for i in self.list:
+            if i["product_name"] == product_name:
+                self.bill_amount -= i["price"]
+                self.list.remove(i)
+                print(product_name, "removed successfully")
+                return
+        print("Product not found")
+
+    def display_cart(self):
+        for i in self.list:
+            print(i)
+
+    def calculate_total(self):
+        return self.bill_amount    
+
+# Test cases
+
+cart = ShoppingCart()
+
+cart.add_product("Laptop", 65000)
+cart.add_product("Mobile", 30000)
+cart.add_product("Headphones", 2500)
+
+print("Initial Cart:")
+cart.display_cart()
+print("Total Bill:", cart.calculate_total())
+
+print("\nRemoving Mobile:")
+cart.remove_product("Mobile")
+
+print("\nUpdated Cart:")
+cart.display_cart()
+print("Total Bill:", cart.calculate_total())
+
+print("\nRemoving non-existing product:")
+cart.remove_product("Tablet")
+
+print("\nFinal Bill:", cart.calculate_total())
+
+class SalaryEmployee:
+    company_name = "Adaps"
+    employees = []
+    def __init__(self,employee_id,name,salary):
+        self.employees.append({"employee_id":employee_id,"name":name,"salary":salary})
+
+    def increase_salary(self,percentage,employee_id):
+        if(percentage<=0):
+            return 
+        for emp in self.employees:
+            if emp["employee_id"] == employee_id:
+                emp["salary"] += emp["salary"]*percentage/100
+            print("Salary updated successfully")    
+
+    def display_details(self):
+        for emp in self.employees:
+            print(emp) 
+
+emp1 = SalaryEmployee(101, "Rahul", 30000)
+emp2 = SalaryEmployee(102, "Priya", 40000)
+emp3 = SalaryEmployee(103, "Kiran", 50000)
+
+emp1.increase_salary(10, 101)
+emp2.increase_salary(20, 102)
+
+emp1.display_details()           
+
