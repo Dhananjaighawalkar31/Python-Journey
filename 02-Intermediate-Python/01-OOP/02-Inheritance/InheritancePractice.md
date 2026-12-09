@@ -1,0 +1,8 @@
+- [x] Problem 1: Single Inheritance
+- [x] Problem 2: Multiple Inheritance
+- [x] Problem 3: Multilevel Inheritance
+- [x] Problem 4: Hierarchical Inheritance
+- [x] Problem 5: Hybrid Inheritance
+- [x] Problem 6: Method Overriding
+- [x] Problem 7: super() Function
+- [x] Problem 8: MRO Practice
