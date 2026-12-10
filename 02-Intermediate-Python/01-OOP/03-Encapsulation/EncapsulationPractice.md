@@ -4,5 +4,5 @@
 - [x] Problem 4: Getters and Setters
 - [x] Problem 5: Property Decorator
 - [x] Problem 6: Data Validation
-- [ ] Problem 7: Read-Only Attributes
+- [x] Problem 7: Read-Only Attributes
 - [ ] Problem 8: Encapsulation with Inheritance
