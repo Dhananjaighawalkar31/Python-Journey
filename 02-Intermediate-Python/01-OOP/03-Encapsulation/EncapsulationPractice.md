@@ -3,6 +3,6 @@
 - [x] Problem 3: Bank Account Encapsulation
 - [x] Problem 4: Getters and Setters
 - [x] Problem 5: Property Decorator
-- [ ] Problem 6: Data Validation
+- [x] Problem 6: Data Validation
 - [ ] Problem 7: Read-Only Attributes
 - [ ] Problem 8: Encapsulation with Inheritance
