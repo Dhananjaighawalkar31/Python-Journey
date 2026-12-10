@@ -1,0 +1,8 @@
+- [x] Problem 1: Public, Protected and Private Attributes
+- [x] Problem 2: Name Mangling
+- [x] Problem 3: Bank Account Encapsulation
+- [x] Problem 4: Getters and Setters
+- [x] Problem 5: Property Decorator
+- [x] Problem 6: Data Validation
+- [x] Problem 7: Read-Only Attributes
+- [x] Problem 8: Encapsulation with Inheritance
