@@ -4,7 +4,7 @@
 
 - [x] 1. Method Overriding – Overriding parent methods, using `super()`, runtime polymorphism and common method signatures.
 - [x] 2. Polymorphism with Inheritance – Parent-child relationships, method resolution and polymorphic behaviour.
-- [ ] 3. Duck Typing – Behaviour-based polymorphism without requiring inheritance.
+- [x] 3. Duck Typing – Behaviour-based polymorphism without requiring inheritance.
 - [ ] 4. Operator Overloading – Using special methods like `__add__()`, `__sub__()`, `__eq__()` and more.
 - [ ] 5. Method Overloading Alternatives – Default arguments, `*args`, `**kwargs` and `singledispatch`.
 - [ ] 6. Abstract Classes and Methods – ABC, `@abstractmethod` and implementing abstract methods.
