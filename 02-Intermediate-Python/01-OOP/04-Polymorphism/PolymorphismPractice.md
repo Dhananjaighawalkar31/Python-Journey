@@ -7,7 +7,7 @@
 - [x] 3. Duck Typing – Behaviour-based polymorphism without requiring inheritance.
 - [x] 4. Operator Overloading – Using special methods like `__add__()`, `__sub__()`, `__eq__()` and more.
 - [x] 5. Method Overloading Alternatives – Default arguments, `*args`, `**kwargs` and `singledispatch`.
-- [ ] 6. Abstract Classes and Methods – ABC, `@abstractmethod` and implementing abstract methods.
+- [x] 6. Abstract Classes and Methods – ABC, `@abstractmethod` and implementing abstract methods.
 
 ## Progress
 
